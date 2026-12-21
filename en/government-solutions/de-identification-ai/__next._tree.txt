@@ -1,0 +1,6 @@
+:HL["/_next/static/chunks/3d_0k8i3gfalk.css","style"]
+:HL["/_next/static/chunks/160x6k71_43gr.css","style"]
+:HL["/_next/static/chunks/3x_2yw_4tiwar.css","style"]
+:HL["/_next/static/media/387c923d20582ec7-s.p.10s_u1_y1odze.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/fb4edce8a3cbfef3-s.p.3aqr1xxws37ij.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":0,"slots":{"children":{"name":"locale","param":{"type":"d","key":"en","siblings":null},"prefetchHints":16,"slots":{"children":{"name":"(home)","param":null,"prefetchHints":0,"slots":{"children":{"name":"government-solutions","param":null,"prefetchHints":0,"slots":{"children":{"name":"slug","param":{"type":"d","key":"de-identification-ai","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}}}}}},"staleTime":300,"buildId":"J6xscZfRO3hVuhXxcQgs3"}
